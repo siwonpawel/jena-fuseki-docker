@@ -74,5 +74,4 @@ case $MAIN in
 esac
 
 ## env | sort
-echo XD exec "$JAVA" $JVM_ARGS -cp "$CP" "$MAIN" "$@"
 exec "$JAVA" $JVM_ARGS -cp "$CP" "$MAIN" "$@"
