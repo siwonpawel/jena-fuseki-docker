@@ -108,6 +108,7 @@ USER $JENA_USER
 RUN \
     mkdir -p $LOGS && \
     mkdir -p $DATA && \
+    mkdir -p ${FUSEKI_DIR}/run && \
     chmod a+x entrypoint.sh
 
 ## Default environment variables.

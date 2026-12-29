@@ -51,5 +51,5 @@ jobs:
           username: ${{ vars.DOCKER_USERNAME }}
           password: ${{ secrets.DOCKER_PAT }}
           repository: psiwon/jena-fuseki-docker
-          short-description: "Docker image for Apache Jena Fuseki, a SPARQL server and RDF database. Supports Jena 6.0.0+ versions, built on Alpine Linux with a minimal JDK runtime and Web GUI."
+          short-description: "Docker image of Apache Jena Fuseki, SPARQL server and RDF database, Alpine Linux and minimal JDK."
           readme-filepath: ./README.md
